@@ -1,10 +1,11 @@
 # Driver Drowsiness Detection 
+# Developed by: Piyush Bhatia, VIT Bhopal University
 
 ## Overview
 The project aims to identify and classify driver drowsiness using deep learning models, specifically Transfer Learning and Convolutional Neural Network with Parallel Convolution Architecture.
 
 ## Dataset
-The dataset used for training and evaluation is the "Driver Drowsiness Dataset (DDD)." It consists of images categorized as drowsy and non-drowsy.
+The dataset used for training and evaluation is the "Driver Drowsiness Dataset (DDD)" publicly available on Kaggle. It consists of images categorized as drowsy and non-drowsy.
 
 ## Code Structure
 - **Data Preparation:**
